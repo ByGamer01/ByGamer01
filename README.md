@@ -39,6 +39,11 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/activity-light.svg" width="780" alt="Contribution totals, streaks and active days">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/snake-light.svg" width="780" alt="Animated snake moving across my contribution graph">
 </picture>
