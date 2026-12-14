@@ -1,44 +1,44 @@
 # <img src="assets/profile-header.svg" width="780" alt="David Gil — Mobile app developer">
 
-## Proyectos
+## Projects
 
-**[FitVerso](https://fitverso.app)** — El Duolingo del fitness: entrenar como un juego, con rachas, niveles y amigos.
-- App publicada en App Store y Google Play, ya en la versión 3.2.
-- Más de 3.000 descargas y 5,0★ en el App Store español.
-- Comunidad propia en Instagram y TikTok ([@fitverso.app](https://www.instagram.com/fitverso.app)).
+**[FitVerso](https://fitverso.app)** — The Duolingo of fitness: training as a game, with streaks, levels and friends.
+- Live on the App Store and Google Play, now on version 3.2.
+- 3,000+ downloads and a 5.0★ rating on the Spanish App Store.
+- Its own community on Instagram and TikTok ([@fitverso.app](https://www.instagram.com/fitverso.app)).
 
-**[Gravity](https://github.com/ByGamer01/gravity)** — Una IA local diminuta, escrita a mano en NumPy, para ordenadores pequeños.
-- 660k parámetros y 590 kB de pesos abiertos: cabe en una Raspberry Pi y no necesita internet.
-- Sin PyTorch, sin CUDA y sin nube: la forward y la backward son 300 líneas de NumPy.
-- Se entrena en unos 30 minutos en una CPU y aprende texto nuevo en el propio dispositivo.
-- Hecho junto a [@Shacortes](https://github.com/Shacortes).
+**[Gravity](https://github.com/ByGamer01/gravity)** — A tiny local AI, hand-written in NumPy, for small computers.
+- 660k parameters and 590 kB of open weights: it fits on a Raspberry Pi and needs no internet.
+- No PyTorch, no CUDA, no cloud: the forward and backward passes are 300 lines of NumPy.
+- Trains in about 30 minutes on a CPU and learns new text on-device.
+- Built with [@Shacortes](https://github.com/Shacortes).
 
-**[Crew](https://github.com/ByGamer01/crew)** — Un equipo de agentes de IA que programan juntos en local, todos al mismo nivel. *No captain.*
-- Convierte los CLIs que ya tienes (Claude, Antigravity, Ollama…) en un equipo con tablero de tareas y buzón compartidos.
-- CLI, app web local y ventana de escritorio, sin dependencias.
-- En pruebas reales, dos agentes cerraron 5 de 5 tareas en una sola ronda, repartiéndoselas y revisándose entre ellos.
+**[Crew](https://github.com/ByGamer01/crew)** — A crew of local AI coding agents working together as peers. *No captain.*
+- Turns the CLIs you already have (Claude, Antigravity, Ollama…) into a team with a shared task board and mailbox.
+- CLI, local web app and desktop window, with zero dependencies.
+- In real runs, two agents closed 5 out of 5 tasks in a single round, splitting the work and reviewing each other.
 
-**[TradeShips.io](https://tradeships.io)** — Juego de estrategia naval en tiempo real: rutas comerciales, puertos y batallas en el mar.
-- Mapas con la geografía real del mundo, partidas multijugador en el navegador.
-- Nueva capa de combate naval: submarinos, torpedos, minas y portaaviones.
+**[TradeShips.io](https://tradeships.io)** — Real-time naval strategy game: trade routes, ports and battles at sea.
+- Maps based on real-world geography, multiplayer in the browser.
+- A new naval combat layer: submarines, torpedoes, mines and aircraft carriers.
 
-**You're Not in the Script** *(código privado)* — Eres el extra n.º 47 y el Director quiere cortarte de su película: sobrevive, gana fama y reescríbete hasta ser el protagonista.
-- Hecho para el **Reddit Game of the Day Hackathon** (diciembre de 2026), como juego diario dentro de Reddit.
-- 5 platós, 26 mejoras en 4 ramas y un papel que crece de *Extra* a *Protagonista*.
-- HTML5 Canvas 2D, sin dependencias. Juégalo en **[itch.io](https://bygamer01.itch.io/youre-not-in-the-script)**.
+**You're Not in the Script** *(private source)* — You're extra #47 and the Director wants to cut you from his movie: survive, earn fame and rewrite your role until you're the lead.
+- Built for the **Reddit Game of the Day Hackathon** (December 2026) as a daily game that runs inside Reddit.
+- 5 film sets, 26 upgrades across 4 branches, and a role that grows from *Extra* to *Lead*.
+- HTML5 Canvas 2D, no dependencies. Play it on **[itch.io](https://bygamer01.itch.io/youre-not-in-the-script)**.
 
-**[WormBruh](https://wormbruh.vercel.app)** — Juego estilo slither: crece rápido y gana a los demás.
+**[WormBruh](https://wormbruh.vercel.app)** — Slither-style game: grow fast and beat everyone else.
 
-**[Nova AI](https://ainovaapp.netlify.app/)** — Chat de IA gamificado, con progreso, recompensas y menos límites.
+**[Nova AI](https://ainovaapp.netlify.app/)** — Gamified AI chat with progress, rewards and fewer frustrating limits.
 
-## Actividad
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/activity-dark.svg">
-  <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/activity-light.svg" width="780" alt="Contribuciones totales, rachas y días activos">
+  <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/activity-light.svg" width="780" alt="Contribution totals, streaks and active days">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/snake-light.svg" width="780" alt="Serpiente animada recorriendo mi gráfico de contribuciones">
+  <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/snake-light.svg" width="780" alt="Animated snake moving across my contribution graph">
 </picture>
