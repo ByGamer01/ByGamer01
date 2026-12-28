@@ -29,7 +29,7 @@
 
 **[WormBruh](https://wormbruh.vercel.app)** — Slither-style game: grow fast and beat everyone else.
 
-**[Nova AI](https://ainovaapp.netlify.app/)** — Gamified AI chat with progress, rewards and fewer frustrating limits.
+**[Nova AI](https://aistarapp.netlify.app/)** — Gamified AI chat with progress, rewards and fewer frustrating limits.
 
 ## Activity
 
