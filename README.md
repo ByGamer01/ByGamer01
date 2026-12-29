@@ -39,8 +39,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/activity-dark.svg">
-  <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/activity-light.svg" width="380" alt="Contribution totals, streaks and active days">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/ghstats-dark.svg">
+  <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/ghstats-light.svg" width="380" alt="GitHub stats: stars, commits, pull requests, current streak and contributions">
 </picture>&emsp;<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/monthly-dark.svg">
   <img src="https://raw.githubusercontent.com/ByGamer01/ByGamer01/stats/monthly-light.svg" width="380" alt="Monthly GitHub contributions">
