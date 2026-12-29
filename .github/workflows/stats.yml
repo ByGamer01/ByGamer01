@@ -62,13 +62,6 @@ jobs:
           ALLOW_DROP: ${{ inputs.allow_drop == true && 'true' || 'false' }}
         run: node .github/scripts/stats.mjs
 
-      - name: Render the ghstats card
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          STATS_USER: ${{ github.repository_owner }}
-          OUT_DIR: ${{ runner.temp }}/stats-out
-        run: node .github/scripts/ghstats/render.mjs
-
       - name: Render the contribution snake
         # Dots use the cards' purple scale; the first colour is the empty cell of each GitHub theme.
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
@@ -86,7 +79,7 @@ jobs:
           OUT_DIR: ${{ runner.temp }}/stats-out
         run: |
           set -euo pipefail
-          files="activity-light.svg activity-dark.svg ghstats-light.svg ghstats-dark.svg monthly-light.svg monthly-dark.svg city-light.svg city-dark.svg snake-light.svg snake-dark.svg"
+          files="activity-light.svg activity-dark.svg monthly-light.svg monthly-dark.svg city-light.svg city-dark.svg snake-light.svg snake-dark.svg"
           for f in $files; do
             test -s "$OUT_DIR/$f" || { echo "::error::missing or empty $f"; exit 1; }
           done
